@@ -1,0 +1,11 @@
+{
+  "name": "Project-1on1",
+  "uuid": "b70e8167-e379-45ff-9273-2552fc6ba13f",
+  "creator": {
+    "version": "3.8.2"
+  },
+  "dependencies": {
+    "@types/lodash": "^4.17.1",
+    "lodash": "^4.17.21"
+  }
+}
